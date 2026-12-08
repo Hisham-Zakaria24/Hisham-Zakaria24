@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="290" viewBox="0 0 860 290">
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff2a8"/><stop offset="0.5" stop-color="#ffd700"/><stop offset="1" stop-color="#b8860b"/></linearGradient><linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/><stop offset="0.5" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient><radialGradient id="halo"><stop offset="0" stop-color="#ffd700" stop-opacity="0.45"/><stop offset="1" stop-color="#ffd700" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="858" height="288" rx="16" fill="url(#bg2)" stroke="#ffd700" stroke-width="2"/>
+<circle cx="430" cy="140" r="120" fill="url(#halo)"><animate attributeName="r" values="105;130;105" dur="3s" repeatCount="indefinite"/></circle>
+<text x="430" y="32" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" fill="#ffd700" letter-spacing="3">TROPHY ROOM</text>
+<g transform="translate(100,125)">
+<animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -5;0 0" dur="2.6s" begin="0s" repeatCount="indefinite"/>
+<polygon points="-22,-60 -4,-60 6,-10 -12,-10" fill="#e53935"/>
+<polygon points="22,-60 4,-60 -6,-10 12,-10" fill="#1e88e5"/>
+<circle cx="0" cy="12" r="34" fill="#ffd700" stroke="#8a5a00" stroke-width="4"/>
+<circle cx="0" cy="12" r="26" fill="none" stroke="#8a5a00" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="0" y="24" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="800" fill="#8a5a00">1</text>
+<text x="0" y="68" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3">GOLD MEDAL</text>
+</g>
+<g transform="translate(255,140) scale(0.85)">
+<animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -6;0 0" dur="3s" begin="0.3s" repeatCount="indefinite"/>
+<path d="M-48,-52 C-92,-52 -90,-8 -44,2" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+<path d="M48,-52 C92,-52 90,-8 44,2" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+<path d="M-50,-70 H50 V-26 C50,8 24,30 0,30 C-24,30 -50,8 -50,-26 Z" fill="url(#gold)" stroke="#8a5a00" stroke-width="2"/>
+<path d="M-36,-64 V-26 C-36,-4 -22,12 -8,20" fill="none" stroke="#fff6bf" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+<polygon points="0,-52 7,-34 26,-34 11,-23 17,-5 0,-16 -17,-5 -11,-23 -26,-34 -7,-34" fill="#fff6bf" stroke="#b8860b" stroke-width="1.5"/>
+<rect x="-9" y="30" width="18" height="22" fill="url(#gold)" stroke="#8a5a00" stroke-width="2"/>
+<rect x="-34" y="52" width="68" height="14" rx="4" fill="url(#gold)" stroke="#8a5a00" stroke-width="2"/>
+<rect x="-24" y="66" width="48" height="10" rx="3" fill="#5c3a00"/>
+<text x="0" y="73.5" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="7" font-weight="700" fill="#ffd700">WIN</text>
+</g>
+<g transform="translate(430,142) scale(1.2)">
+<animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -6;0 0" dur="3s" begin="0s" repeatCount="indefinite"/>
+<path d="M-48,-52 C-92,-52 -90,-8 -44,2" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+<path d="M48,-52 C92,-52 90,-8 44,2" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+<path d="M-50,-70 H50 V-26 C50,8 24,30 0,30 C-24,30 -50,8 -50,-26 Z" fill="url(#gold)" stroke="#8a5a00" stroke-width="2"/>
+<path d="M-36,-64 V-26 C-36,-4 -22,12 -8,20" fill="none" stroke="#fff6bf" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+<polygon points="0,-52 7,-34 26,-34 11,-23 17,-5 0,-16 -17,-5 -11,-23 -26,-34 -7,-34" fill="#fff6bf" stroke="#b8860b" stroke-width="1.5"/>
+<rect x="-9" y="30" width="18" height="22" fill="url(#gold)" stroke="#8a5a00" stroke-width="2"/>
+<rect x="-34" y="52" width="68" height="14" rx="4" fill="url(#gold)" stroke="#8a5a00" stroke-width="2"/>
+<rect x="-24" y="66" width="48" height="10" rx="3" fill="#5c3a00"/>
+<text x="0" y="73.5" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="7" font-weight="700" fill="#ffd700">CHAMP</text>
+</g>
+<g transform="translate(605,140) scale(0.85)">
+<animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -6;0 0" dur="3s" begin="0.6s" repeatCount="indefinite"/>
+<path d="M-48,-52 C-92,-52 -90,-8 -44,2" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+<path d="M48,-52 C92,-52 90,-8 44,2" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+<path d="M-50,-70 H50 V-26 C50,8 24,30 0,30 C-24,30 -50,8 -50,-26 Z" fill="url(#gold)" stroke="#8a5a00" stroke-width="2"/>
+<path d="M-36,-64 V-26 C-36,-4 -22,12 -8,20" fill="none" stroke="#fff6bf" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+<polygon points="0,-52 7,-34 26,-34 11,-23 17,-5 0,-16 -17,-5 -11,-23 -26,-34 -7,-34" fill="#fff6bf" stroke="#b8860b" stroke-width="1.5"/>
+<rect x="-9" y="30" width="18" height="22" fill="url(#gold)" stroke="#8a5a00" stroke-width="2"/>
+<rect x="-34" y="52" width="68" height="14" rx="4" fill="url(#gold)" stroke="#8a5a00" stroke-width="2"/>
+<rect x="-24" y="66" width="48" height="10" rx="3" fill="#5c3a00"/>
+<text x="0" y="73.5" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="7" font-weight="700" fill="#ffd700">WIN</text>
+</g>
+<g transform="translate(760,125)">
+<animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -5;0 0" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+<polygon points="-22,-60 -4,-60 6,-10 -12,-10" fill="#e53935"/>
+<polygon points="22,-60 4,-60 -6,-10 12,-10" fill="#1e88e5"/>
+<circle cx="0" cy="12" r="34" fill="#ffd700" stroke="#8a5a00" stroke-width="4"/>
+<circle cx="0" cy="12" r="26" fill="none" stroke="#8a5a00" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="0" y="24" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="800" fill="#8a5a00">1</text>
+<text x="0" y="68" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3">TOP PERFORMER</text>
+</g>
+<g transform="translate(340,50)"><path d="M0,-9 L2.5,-2.5 L9,0 L2.5,2.5 L0,9 L-2.5,2.5 L-9,0 L-2.5,-2.5 Z" fill="#fff6bf"><animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="0.3;1.2;0.3" dur="2.2s" begin="0s" repeatCount="indefinite"/></path></g>
+<g transform="translate(520,48)"><path d="M0,-9 L2.5,-2.5 L9,0 L2.5,2.5 L0,9 L-2.5,2.5 L-9,0 L-2.5,-2.5 Z" fill="#fff6bf"><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="0.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="0.3;1.2;0.3" dur="2.6s" begin="0.8s" repeatCount="indefinite"/></path></g>
+<g transform="translate(430,40)"><path d="M0,-9 L2.5,-2.5 L9,0 L2.5,2.5 L0,9 L-2.5,2.5 L-9,0 L-2.5,-2.5 Z" fill="#fff6bf"><animate attributeName="opacity" values="0;1;0" dur="1.8s" begin="0.4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="0.3;1.2;0.3" dur="1.8s" begin="0.4s" repeatCount="indefinite"/></path></g>
+<g transform="translate(200,60)"><path d="M0,-9 L2.5,-2.5 L9,0 L2.5,2.5 L0,9 L-2.5,2.5 L-9,0 L-2.5,-2.5 Z" fill="#fff6bf"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.1s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="0.3;1.2;0.3" dur="2.4s" begin="1.1s" repeatCount="indefinite"/></path></g>
+<g transform="translate(660,62)"><path d="M0,-9 L2.5,-2.5 L9,0 L2.5,2.5 L0,9 L-2.5,2.5 L-9,0 L-2.5,-2.5 Z" fill="#fff6bf"><animate attributeName="opacity" values="0;1;0" dur="2.0s" begin="0.3s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="0.3;1.2;0.3" dur="2.0s" begin="0.3s" repeatCount="indefinite"/></path></g>
+<g transform="translate(60,150)"><path d="M0,-9 L2.5,-2.5 L9,0 L2.5,2.5 L0,9 L-2.5,2.5 L-9,0 L-2.5,-2.5 Z" fill="#fff6bf"><animate attributeName="opacity" values="0;1;0" dur="2.3s" begin="0.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="0.3;1.2;0.3" dur="2.3s" begin="0.6s" repeatCount="indefinite"/></path></g>
+<g transform="translate(800,150)"><path d="M0,-9 L2.5,-2.5 L9,0 L2.5,2.5 L0,9 L-2.5,2.5 L-9,0 L-2.5,-2.5 Z" fill="#fff6bf"><animate attributeName="opacity" values="0;1;0" dur="2.7s" begin="1.3s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="0.3;1.2;0.3" dur="2.7s" begin="1.3s" repeatCount="indefinite"/></path></g>
+<text x="430" y="268" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#e6edf3">WINNING CUP UNLOCKED  -  AI CHAMPION  -  SHIPPING TO PRODUCTION</text>
+</svg>
