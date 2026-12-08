@@ -10,7 +10,13 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hisham-zakaria24)
 [![GitHub](https://img.shields.io/badge/GitHub-Hisham--Zakaria24-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hisham-Zakaria24)
-![Profile Views](https://komarev.com/ghpvc/?username=Hisham-Zakaria24&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=Hisham-Zakaria24&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS&base=1998)
+
+<br/>
+
+![Winner](https://img.shields.io/badge/WINNER_MINDSET-FFD700?style=for-the-badge&labelColor=0f2027)
+![Champion](https://img.shields.io/badge/BUILDING_LIKE_A_CHAMPION-FFB300?style=for-the-badge&labelColor=203a43)
+![Trophy](https://img.shields.io/badge/SHIPPING_TO_PRODUCTION-00D4FF?style=for-the-badge&labelColor=2c5364)
 
 </div>
 
@@ -45,6 +51,16 @@ Exploring advanced AI architectures, scaling production-grade LLM applications, 
 
 ### 💬 Ask Me About
 `Forward Deployed Engineering` `Generative AI` `LLMs` `RAG` `AI Agents` `LangChain` `LangGraph` `Claude API` `OpenAI API` `MCP` `Intelligent Document Processing` `Python` `FastAPI` `AWS Bedrock` `AI Automation` `Enterprise AI Solutions`
+
+---
+
+## 🏆 Hall of Fame
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Hisham-Zakaria24/Hisham-Zakaria24/main/assets/hall-of-fame.svg" alt="Hall of Fame" width="100%" />
+
+</div>
 
 ---
 
@@ -151,11 +167,19 @@ Exploring advanced AI architectures, scaling production-grade LLM applications, 
 
 </div>
 
-## 🏆 GitHub Trophies
+## 🏆 Trophy Room
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Hisham-Zakaria24&theme=radical&no-frame=true&no-bg=true&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
+<img src="https://raw.githubusercontent.com/Hisham-Zakaria24/Hisham-Zakaria24/main/assets/trophies.svg" alt="Trophy Room" width="100%" />
+
+</div>
+
+## 🔥 Daily Streak + Snake Game
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Hisham-Zakaria24/Hisham-Zakaria24/main/assets/streak-snake.svg" alt="Daily streak - fully green - with snake game" width="100%" />
 
 </div>
 
@@ -168,6 +192,10 @@ Exploring advanced AI architectures, scaling production-grade LLM applications, 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/Reach_me_on-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hisham-zakaria24)
+
+<br/>
+
+### 🏆 *Winners don't wait for opportunities — they ship them.* 🏆
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="Footer" />
 
