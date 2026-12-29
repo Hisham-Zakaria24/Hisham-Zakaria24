@@ -16,7 +16,7 @@
 
 ![Winner](https://img.shields.io/badge/WINNER_MINDSET-FFD700?style=for-the-badge&labelColor=0f2027)
 ![Champion](https://img.shields.io/badge/BUILDING_LIKE_A_CHAMPION-FFB300?style=for-the-badge&labelColor=203a43)
-![Trophy](https://img.shields.io/badge/SHIPPING_TO_PRODUCTION-00D4FF?style=for-the-badge&labelColor=2c5364)
+![Shipping](https://img.shields.io/badge/SHIPPING_TO_PRODUCTION-00D4FF?style=for-the-badge&labelColor=2c5364)
 
 </div>
 
@@ -54,16 +54,6 @@ Exploring advanced AI architectures, scaling production-grade LLM applications, 
 
 ---
 
-## 🏆 Hall of Fame
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Hisham-Zakaria24/Hisham-Zakaria24/main/assets/hall-of-fame.svg" alt="Hall of Fame" width="100%" />
-
-</div>
-
----
-
 ## 🧠 Focus Areas
 
 | 🤖 AI Agents | 📚 RAG Systems | 🔌 MCP | 🛡️ Guardrails & Evals |
@@ -75,8 +65,8 @@ Exploring advanced AI architectures, scaling production-grade LLM applications, 
 ## 🛠️ Tech Stack
 
 ### 🤖 GenAI & LLM Engineering
-![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-2c5364?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-203a43?style=for-the-badge)
@@ -98,7 +88,7 @@ Exploring advanced AI architectures, scaling production-grade LLM applications, 
 ![IDP](https://img.shields.io/badge/Intelligent_Document_Processing-2c5364?style=for-the-badge)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Human-in-the-Loop](https://img.shields.io/badge/Human--in--the--Loop-203a43?style=for-the-badge)
@@ -114,7 +104,7 @@ Exploring advanced AI architectures, scaling production-grade LLM applications, 
 ### ⚙️ Backend & Integrations
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-2c5364?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST_APIs-2c5364?style=for-the-badge)
 ![OAuth2](https://img.shields.io/badge/OAuth2-EB5424?style=for-the-badge)
 ![Microservices](https://img.shields.io/badge/Microservices-203a43?style=for-the-badge)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white)
@@ -159,7 +149,6 @@ Exploring advanced AI architectures, scaling production-grade LLM applications, 
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.shion.dev/api?username=Hisham-Zakaria24&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Hisham-Zakaria24&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
 
 <br/>
 
@@ -167,19 +156,22 @@ Exploring advanced AI architectures, scaling production-grade LLM applications, 
 
 </div>
 
-## 🏆 Trophy Room
+## 💻 Languages Used Across My Repositories
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hisham-Zakaria24/Hisham-Zakaria24/main/assets/trophies.svg" alt="Trophy Room" width="100%" />
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
-</div>
-
-## 🔥 Daily Streak + Snake Game
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Hisham-Zakaria24/Hisham-Zakaria24/main/assets/streak-snake.svg" alt="Daily streak - fully green - with snake game" width="100%" />
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Hisham-Zakaria24&theme=tokyonight&hide_border=true&layout=compact&langs_count=10&hide=dockerfile,makefile,batchfile,jinja" alt="Most used languages across repositories" />
 
 </div>
 
@@ -195,7 +187,7 @@ Exploring advanced AI architectures, scaling production-grade LLM applications, 
 
 <br/>
 
-### 🏆 *Winners don't wait for opportunities — they ship them.* 🏆
+### *Winners don't wait for opportunities — they ship them.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="Footer" />
 
